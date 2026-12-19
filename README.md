@@ -47,4 +47,4 @@ Use o arquivo `CITATION.cff`. O DOI deverá ser incluído após a publicação e
 
 ## Licenciamento
 
-Licença do código original ainda não definida. Antes de tornar o repositório público, confirmar autoria, titularidade, condições de redistribuição e licença com os respectivos titulares. A biblioteca PDF.js pertence a seus autores e é distribuída sob Apache-2.0; o aviso de licença está em `public/vendor/LICENSE-pdfjs.txt`. Não se concede licença para o código original por meio deste pacote de preparação.
+O código original do GUARDIÃO está sujeito à reserva de direitos autorais (All Rights Reserved), nos termos de [LICENSE.txt](LICENSE.txt), sem concessão de licença geral de código aberto. A publicação para consulta não transfere titularidade nem altera as permissões previstas em lei ou nos termos das plataformas. A biblioteca PDF.js pertence a seus autores e é distribuída sob Apache-2.0; o aviso de licença está em `public/vendor/LICENSE-pdfjs.txt`. A reserva de direitos não se estende a componentes de terceiros. Confirmar a titularidade e a autorização de divulgação antes do depósito científico.

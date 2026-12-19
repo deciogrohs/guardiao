@@ -12,6 +12,11 @@
 
 A revisão web 3 foi implantada em 19 de dezembro de 2026 em ambiente piloto. Verificações após a implantação confirmaram o bloqueio de acesso anônimo e de conta não autorizada. Os testes realizados não substituem homologação integral do banco, armazenamento, autenticação, análise de segurança e políticas institucionais.
 
+### Preparação da publicação
+
+- Inclui aviso de direitos reservados para o código original, preservando as licenças de terceiros.
+- Atualiza os metadados de citação, a documentação de publicação e o manifesto de integridade; sem mudanças no código executável.
+
 ## Versão web 2
 
 - Base compartilhada, submissão de PDF e comparação interna.

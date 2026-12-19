@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 3.0.0-rc.2 — candidata a lançamento (revisão de empacotamento)
+
+- A primeira release pública v3.0.0-rc.1 foi publicada antes da inclusão das pastas de código e do aviso de direitos reservados. O conteúdo completo do repositório havia sido validado em seguida.
+- Esta revisão preserva todos os 34 arquivos do pacote completo (incluindo o manifesto atualizado), contém o aviso de direitos reservados e permite arquivar o código-fonte e a documentação completos.
+- Sem alterações no código executável da revisão web 3. A aplicação permanece em caráter piloto, sem homologação para TCCs reais.
+
 ## 3.0.0-rc.1 — candidata a lançamento
 
 - Restrições de listagem e de comparação aplicadas no servidor.

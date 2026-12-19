@@ -5,7 +5,7 @@ title: "GUARDIÃO: Sistema de Verificação de Similaridade e Integridade Acadê
 authors:
   - family-names: "Gröhs"
     given-names: "Décio de Oliveira"
-version: "3.0.0-rc.1"
+version: "3.0.0-rc.2"
 abstract: "Sistema web para identificação de coincidências textuais em um acervo acadêmico restrito, com comparação global de TCCs, perfis de acesso, auditoria e recursos de privacidade. Candidata a lançamento, ainda não homologada para dados reais."
 keywords:
   - integridade acadêmica

@@ -3,7 +3,7 @@
 **Produto:** GUARDIÃO — Sistema de Verificação de Similaridade e Integridade Acadêmica  
 **Proponente:** Décio de Oliveira Gröhs  
 **Ano de desenvolvimento:** 2026  
-**Versão documental:** 3.0.0-rc.1 (candidata a lançamento web)
+**Versão documental:** 3.0.0-rc.2 (candidata a lançamento web)
 
 ## 1. Problema e objetivo
 

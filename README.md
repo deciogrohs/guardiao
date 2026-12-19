@@ -2,7 +2,9 @@
 
 Software técnico-científico voltado à comparação textual de trabalhos de conclusão de curso (TCCs) em acervo acadêmico restrito. A solução foi concebida em 2026 por Décio de Oliveira Gröhs para auxiliar a identificação de coincidências textuais entre trabalhos vinculados a diferentes orientadores, com desenvolvimento assistido por inteligência artificial.
 
-**Versão deste pacote:** 3.0.0-rc.1 (candidata a lançamento da revisão web 3).
+**Versão deste pacote:** 3.0.0-rc.2 (candidata a lançamento da revisão web 3).
+
+**Nota da revisão:** esta versão corrige o empacotamento da primeira release pública, que foi criada antes da inclusão do código-fonte completo. Não altera o código executável da revisão web 3.
 
 **Estado:** versão web 3 implantada em 19 de dezembro de 2026 em https://guardiao.hatchable.site, em ambiente piloto destinado a documentos fictícios. A base de documentos permaneceu vazia e as contas autorizadas foram preservadas; verificações de acesso bloquearam requisições anônimas e de conta não autorizada. Ainda não houve homologação institucional, auditoria independente ou validação integral das permissões entre orientadores autenticados.
 
@@ -43,7 +45,7 @@ Este pacote não contém TCCs reais, banco de dados, contas, tokens de acesso, s
 
 ## Citação
 
-Use o arquivo `CITATION.cff`. O DOI deverá ser incluído após a publicação efetiva da versão no Zenodo. Não existe DOI atribuído a este pacote.
+Use o arquivo `CITATION.cff`. O DOI deverá ser incluído após a publicação efetiva da versão no Zenodo. O DOI específico desta revisão deve ser incluído somente após sua publicação efetiva; o registro anterior é preservado como histórico.
 
 ## Licenciamento
 

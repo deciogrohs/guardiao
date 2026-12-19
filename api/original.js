@@ -1,0 +1,5 @@
+import {db,storage} from 'hatchable';
+import {permission,canRead,granted,audit,validId} from 'lib/guardiao.js';
+export const access='user';
+export const methods=['GET'];
+export default async function(req,res){res.setHeader('Cache-Control','no-store');const who=await permission(req,res);if(!who)return;const id=String(req.query?.id||'');if(!validId(id))return res.status(400).json({error:'Identificador inválido.'});const {rows}=await db.query('SELECT object_key,filename,submitter_id FROM guardiao_docs WHERE id=$1',[id]);const r=rows[0];if(!r||(!canRead(r,who)&&!(await granted(who,id))))return res.status(404).json({error:'Documento não encontrado.'});await audit(who,'pdf_consultado',id);const f=await storage.get(r.object_key);res.setHeader('Content-Type','application/pdf');res.setHeader('Content-Disposition',"attachment; filename*=UTF-8''"+encodeURIComponent(r.filename));res.setHeader('X-Content-Type-Options','nosniff');return res.send(f.buffer)}

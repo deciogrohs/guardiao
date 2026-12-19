@@ -1,0 +1,20 @@
+CREATE TABLE guardiao_docs (
+ id BIGSERIAL PRIMARY KEY,
+ submitter_id TEXT NOT NULL,
+ submitter_email TEXT NOT NULL,
+ title TEXT NOT NULL,
+ author TEXT NOT NULL,
+ advisor TEXT NOT NULL,
+ cohort TEXT NOT NULL DEFAULT '',
+ status TEXT NOT NULL CHECK (status IN ('Em avaliação','Defendido','Versão final','Arquivo histórico')),
+ filename TEXT NOT NULL,
+ object_key TEXT NOT NULL UNIQUE,
+ bytes INTEGER NOT NULL CHECK (bytes > 0),
+ sha TEXT NOT NULL,
+ body TEXT NOT NULL,
+ word_count INTEGER NOT NULL,
+ refs_excluded BOOLEAN NOT NULL,
+ created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+ last_scan TIMESTAMPTZ,
+ scanned_count INTEGER NOT NULL DEFAULT 0
+);

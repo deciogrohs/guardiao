@@ -1,0 +1,13 @@
+Copyright © 2026 Décio de Oliveira Gröhs.
+
+GUARDIÃO — Sistema de Verificação de Similaridade e Integridade Acadêmica.
+
+Todos os direitos reservados — All Rights Reserved.
+
+O código-fonte original deste software é disponibilizado para consulta, avaliação e referência técnico-científica.
+
+Sua reprodução, modificação, distribuição, exploração comercial ou incorporação em outros sistemas depende de autorização prévia e expressa do titular, ressalvadas as permissões legais e os termos das plataformas de publicação.
+
+A disponibilização pública do código-fonte não implica cessão de direitos autorais ou concessão de licença de código aberto.
+
+Os componentes e bibliotecas de terceiros permanecem sujeitos às suas respectivas licenças.
